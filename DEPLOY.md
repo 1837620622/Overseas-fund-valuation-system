@@ -117,5 +117,5 @@ docker run -d -p 3000:3000 fund-valuation
 
 ## 👨‍💻 作者
 
-- **微信**: 1837620622（传康kk）
-- **邮箱**: 2040168455@qq.com
+- **作者**: 传康kk
+- **邮箱**: chuankangkk1@gmail.com
