@@ -181,8 +181,7 @@ Overseas-fund-valuation-system/
 
 ## 👨‍💻 作者信息
 
-- **微信**: 1837620622（传康kk）
-- **邮箱**: 2040168455@qq.com
+- **邮箱**: chuankangkk1@gmail.com
 - **咸鱼 / B站**: 万能程序员
 
 ---
